@@ -170,8 +170,15 @@ footer{padding:50px 20px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important;transition-duration:.01ms !important}}
 </style>
 <style>
-.card.featured{position:relative;border:2px solid #f5c542 !important;box-shadow:0 0 22px rgba(245,197,66,.35)}
-.card.featured::before{content:"\2605 FEATURED";position:absolute;top:-11px;left:16px;background:#f5c542;color:#0d1117;font:700 11px monospace;padding:3px 10px;border-radius:10px}
+.spotlight{max-width:640px;margin:0 auto 40px;text-align:center;border:2px solid #f5c542;border-radius:18px;overflow:hidden;background:var(--card-bg);box-shadow:0 0 34px rgba(245,197,66,.28);transition:transform .3s}
+.spotlight:hover{transform:translateY(-6px)}
+.spotlight img{display:block;width:100%;height:auto;border-bottom:1px solid var(--border)}
+.spotlight-body{padding:28px 24px}
+.spotlight-badge{display:inline-block;background:#f5c542;color:#0d1117;font:700 12px monospace;padding:5px 14px;border-radius:20px}
+.spotlight h3{font-size:1.7rem;margin:14px 0 10px;color:var(--text-strong)}
+.spotlight p{color:var(--text-dim);line-height:1.6;margin:0 auto 16px;max-width:500px}
+.spotlight .tag-container,.spotlight .project-links{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.spotlight .project-links .repo-link{flex:0 1 180px;width:auto}
 </style>
 </head>
 <body>
@@ -303,6 +310,20 @@ footer{padding:50px 20px}
 
     <section id="projects">
         <h2>// PROJECT_REPOSITORY_V2.1</h2>
+        <div class="spotlight">
+            <img src="https://joke-forge.vercel.app/og-image.png" alt="JokeForge AI Pinoy joke generator" onerror="this.style.display='none'">
+            <div class="spotlight-body">
+                <span class="spotlight-badge">&#9733; FEATURED PROJECT</span>
+                <h3>JokeForge: AI Pinoy Joke Generator</h3>
+                <p>A full-stack app that generates fresh jokes in Bisaya, Tagalog, or English, with joke battles, a leaderboard, favorites, and share cards.</p>
+                <div class="tag-container"><span class="tag">NEXT.JS_16</span><span class="tag">GROQ_LLM</span><span class="tag">SUPABASE</span><span class="tag">TAILWIND</span></div>
+                <div class="project-links">
+                    <a href="https://joke-forge.vercel.app" target="_blank" rel="noopener noreferrer" class="repo-link">LIVE DEMO</a>
+                    <a href="https://github.com/Seven25-ui/joke-forge" target="_blank" rel="noopener noreferrer" class="repo-link secondary">SOURCE</a>
+                </div>
+            </div>
+        </div>
+
         <div class="project-grid">
 
             <div class="card highlight">
@@ -342,19 +363,6 @@ footer{padding:50px 20px}
                 </div>
             </div>
             
-            <div class="card featured">
-                <div>
-                    <h3>JokeForge: AI Pinoy Joke Generator</h3>
-                    <p class="case"><strong>Problem:</strong> most joke generators don't speak Bisaya or Tagalog.</p>
-                    <p class="case"><strong>Solution:</strong> a full-stack Next.js app that generates jokes in Bisaya, Tagalog, or English, with joke battles, a leaderboard, favorites, and share cards.</p>
-                    <div class="tag-container"><span class="tag">NEXT.JS_16</span><span class="tag">GROQ_LLM</span><span class="tag">SUPABASE</span><span class="tag">TAILWIND</span></div>
-                </div>
-                <div class="project-links">
-                    <a href="https://joke-forge.vercel.app" target="_blank" rel="noopener noreferrer" class="repo-link">LIVE DEMO</a>
-                    <a href="https://github.com/Seven25-ui/joke-forge" target="_blank" rel="noopener noreferrer" class="repo-link secondary">SOURCE</a>
-                </div>
-            </div>
-
             <div class="card">
                 <div>
                     <h3>Seven AI: Movie Chatbot</h3>
