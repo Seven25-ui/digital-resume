@@ -169,6 +169,10 @@ footer{padding:50px 20px}
 .contact-links a{margin:0 8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;scroll-behavior:auto !important;transition-duration:.01ms !important}}
 </style>
+<style>
+.card.featured{position:relative;border:2px solid #f5c542 !important;box-shadow:0 0 22px rgba(245,197,66,.35)}
+.card.featured::before{content:"\2605 FEATURED";position:absolute;top:-11px;left:16px;background:#f5c542;color:#0d1117;font:700 11px monospace;padding:3px 10px;border-radius:10px}
+</style>
 </head>
 <body>
 
@@ -338,6 +342,19 @@ footer{padding:50px 20px}
                 </div>
             </div>
             
+            <div class="card featured">
+                <div>
+                    <h3>JokeForge: AI Pinoy Joke Generator</h3>
+                    <p class="case"><strong>Problem:</strong> most joke generators don't speak Bisaya or Tagalog.</p>
+                    <p class="case"><strong>Solution:</strong> a full-stack Next.js app that generates jokes in Bisaya, Tagalog, or English, with joke battles, a leaderboard, favorites, and share cards.</p>
+                    <div class="tag-container"><span class="tag">NEXT.JS_16</span><span class="tag">GROQ_LLM</span><span class="tag">SUPABASE</span><span class="tag">TAILWIND</span></div>
+                </div>
+                <div class="project-links">
+                    <a href="https://joke-forge.vercel.app" target="_blank" rel="noopener noreferrer" class="repo-link">LIVE DEMO</a>
+                    <a href="https://github.com/Seven25-ui/joke-forge" target="_blank" rel="noopener noreferrer" class="repo-link secondary">SOURCE</a>
+                </div>
+            </div>
+
             <div class="card">
                 <div>
                     <h3>Seven AI: Movie Chatbot</h3>
